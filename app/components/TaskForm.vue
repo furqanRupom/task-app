@@ -77,7 +77,7 @@ const handleSubmit = () => {
 
         <button
             type="submit"
-            class="rounded-lg bg-slate-900 px-5 py-3 text-sm font-medium text-white transition hover:bg-slate-700"
+            class="rounded-lg bg-slate-900 px-5 py-3 cursor-pointer text-sm font-medium text-white transition hover:bg-slate-700"
         >
             {{ submitLabel }}
         </button>
