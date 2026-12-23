@@ -1,75 +1,52 @@
-# Nuxt Minimal Starter
+# Task App
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A simple Task Management App built with Nuxt.js, Vue 3, TypeScript, and Tailwind CSS. It allows users to create, manage, update, and track their tasks.
 
-## Setup
+## Features
 
-Make sure to install dependencies:
+- View all tasks
+- Create new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed or pending
+- View individual task details
+- Home page with task statistics
+
+## Technologies
+
+- Nuxt.js
+- Vue 3
+- TypeScript
+- Tailwind CSS
+
+## Getting Started
+
+Clone the repository:
 
 ```bash
-# npm
+git cline https://github.com/furqanRupom/task-app.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd task-app
+```
+
+Install dependencies:
+
+```bash
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+Run the development server:
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-Build the application for production:
+## Note
 
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+This project uses Nuxt's `useState()` for shared task state. Data is not permanently stored and resets when the application reloads.
